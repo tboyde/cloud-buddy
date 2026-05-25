@@ -27,7 +27,7 @@ Cloud Buddy is a Google Cloud learning feed built with React + TypeScript. It pu
 npm install
 
 # Start dev server
-git run dev
+npm run dev
 
 # Build for production
 npm run build
