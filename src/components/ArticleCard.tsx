@@ -12,7 +12,7 @@ const PROVIDER_LABEL: Record<string, string> = {
 };
 
 export default function ArticleCard({ article }: ArticleCardProps) {
-  const cover = article.cover_image || article.social_image;
+  const cover = article.cover_image;
   const date = article.published_at
     ? new Date(article.published_at).toLocaleDateString("en-US", {
         month: "short",

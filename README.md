@@ -1,8 +1,8 @@
 # ☁️ Cloud Buddy
 
-> Your BFF for prepping for the GCP ACE Exam
+> Your AI bestie for cloud learning, developer productivity, and infrastructure education.
 
-Cloud Buddy is a Google Cloud learning feed built with React + TypeScript. It pulls live articles from the Dev.to public API, filtered for GCP, Kubernetes, Terraform, and other cloud topics — so you always have fresh content to learn from.
+Cloud Buddy is an AI-powered cloud learning and developer productivity platform designed to simplify the journey into cloud engineering, DevOps, and modern infrastructure. Built with React, TypeScript, and Vite, the platform aggregates real-time technical content and transforms scattered learning resources into a centralized, approachable experience for engineers, students, and aspiring cloud professionals. From certification prep to infrastructure concepts, tooling insights, and curated developer resources, Cloud Buddy aims to become the “AI bestie” for navigating the evolving cloud ecosystem.
 
 ## Features
 
